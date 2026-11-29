@@ -7,14 +7,22 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using GestionHotelera.Datos;
+using System.Data.SqlClient;
 
 namespace GestionHotelera
 {
-    public partial class Form1 : Form
+    public partial class FormLogin : Form
     {
-        public Form1()
+        public FormLogin()
         {
             InitializeComponent();
+        }
+
+        private void buttonRegistro_Click(object sender, EventArgs e)
+        {
+            FormRegistro registro = new FormRegistro();
+            registro.ShowDialog();
         }
     }
 }

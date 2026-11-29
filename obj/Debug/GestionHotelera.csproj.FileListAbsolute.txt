@@ -1,0 +1,15 @@
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\bin\Debug\GestionHotelera.exe.config
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\bin\Debug\GestionHotelera.exe
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\bin\Debug\GestionHotelera.pdb
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.csproj.AssemblyReference.cache
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.FormHabitaciones.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.FormLogin.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.FormMenu.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.FormPago.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.FormRegistro.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.FormReserva.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.Properties.Resources.resources
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.csproj.GenerateResource.cache
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.csproj.CoreCompileInputs.cache
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.exe
+C:\Users\misan\source\repos\GestionHotelera\GestionHotelera\obj\Debug\GestionHotelera.pdb
