@@ -58,6 +58,8 @@
             this.textBoxContraseña.Name = "textBoxContraseña";
             this.textBoxContraseña.Size = new System.Drawing.Size(202, 26);
             this.textBoxContraseña.TabIndex = 2;
+            this.textBoxContraseña.UseSystemPasswordChar = true;
+            this.textBoxContraseña.TextChanged += new System.EventHandler(this.textBoxContraseña_TextChanged);
             // 
             // label2
             // 
@@ -76,6 +78,7 @@
             this.buttonLogin.TabIndex = 4;
             this.buttonLogin.Text = "Iniciar Sesion";
             this.buttonLogin.UseVisualStyleBackColor = true;
+            this.buttonLogin.Click += new System.EventHandler(this.buttonLogin_Click);
             // 
             // buttonRegistro
             // 

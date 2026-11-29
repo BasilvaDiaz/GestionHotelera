@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using GestionHotelera.Datos;
+using System.Data.SqlClient;
 
 namespace GestionHotelera
 {
@@ -15,6 +17,11 @@ namespace GestionHotelera
         public FormReserva()
         {
             InitializeComponent();
+        }
+
+        private void FormReserva_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

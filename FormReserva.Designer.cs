@@ -76,6 +76,7 @@
             this.Controls.Add(this.comboBoxHabitaciones);
             this.Name = "FormReserva";
             this.Text = "FormReserva";
+            this.Load += new System.EventHandler(this.FormReserva_Load);
             this.ResumeLayout(false);
 
         }

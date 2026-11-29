@@ -61,6 +61,7 @@
             this.Controls.Add(this.dataGridViewHabitaciones);
             this.Name = "FormHabitaciones";
             this.Text = "FormHabitaciones";
+            this.Load += new System.EventHandler(this.FormHabitaciones_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridViewHabitaciones)).EndInit();
             this.ResumeLayout(false);
 

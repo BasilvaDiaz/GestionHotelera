@@ -16,5 +16,11 @@ namespace GestionHotelera
         {
             InitializeComponent();
         }
+
+        private void buttonverHabitacion_Click(object sender, EventArgs e)
+        {
+            FormHabitaciones habitaciones = new FormHabitaciones();
+            habitaciones.ShowDialog();
+        }
     }
 }

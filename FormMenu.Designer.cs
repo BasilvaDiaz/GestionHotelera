@@ -43,6 +43,7 @@
             this.buttonverHabitacion.TabIndex = 0;
             this.buttonverHabitacion.Text = "Ver Habitaciones";
             this.buttonverHabitacion.UseVisualStyleBackColor = true;
+            this.buttonverHabitacion.Click += new System.EventHandler(this.buttonverHabitacion_Click);
             // 
             // buttonReservar
             // 
